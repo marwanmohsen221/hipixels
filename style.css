@@ -145,10 +145,9 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
 .side-marquee { overflow: hidden; padding: 6px 0; mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent); }
 .marquee-track { display: flex; gap: 22px; width: max-content; animation: marquee 14s linear infinite; font-weight: 800; font-size: 12px; }
 @keyframes marquee { to { transform: translateX(-50%); } }
-.side-email { display: flex; justify-content: space-between; width: 100%; background: var(--card); border-radius: 8px; padding: 9px 12px; font-size: 11px; color: var(--muted); }
 
 /* dark sidebar while over dark section */
-body.on-dark .side-card, body.on-dark .side-email { background: rgba(5,23,24,.92); color: #e8fffb; }
+body.on-dark .side-card { background: rgba(5,23,24,.92); color: #e8fffb; }
 body.on-dark .side-text { color: #bbb; }
 body.on-dark .side-nav a:hover { background: #103637; }
 body.on-dark .side-stats strong { color: var(--aqua); }
@@ -282,7 +281,7 @@ body.on-dark .side-marquee { color: #e8fffb; }
 .footer-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 24px; font-size: 12px; color: var(--muted); }
 .footer-row a:hover { color: var(--ink); text-decoration: underline; }
 
-/* ---------- modal & toast ---------- */
+/* ---------- modal ---------- */
 .modal { position: fixed; inset: 0; background: rgba(0,0,0,.7); display: grid; place-items: center; z-index: 100; opacity: 0; pointer-events: none; transition: opacity .3s; padding: 16px; }
 .modal.open { opacity: 1; pointer-events: auto; }
 .modal-box { background: var(--bg-2); border: 1px solid #153637; border-radius: 18px; padding: 36px; max-width: 560px; width: 100%; position: relative; transform: translateY(20px); transition: transform .3s; }
@@ -291,8 +290,6 @@ body.on-dark .side-marquee { color: #e8fffb; }
 .modal-year { font-family: var(--display); font-weight: 900; font-size: 56px; color: var(--aqua); line-height: 1; }
 .modal-title { font-family: var(--display); font-size: 30px; margin: 10px 0 14px; }
 .modal-body { color: var(--muted); }
-.toast { position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 80px); background: var(--aqua); color: var(--on-aqua); padding: 10px 18px; border-radius: 8px; font-size: 13px; z-index: 120; transition: transform .3s; }
-.toast.show { transform: translate(-50%, 0); }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1100px) {
@@ -422,9 +419,7 @@ main { position: relative; z-index: 2; }
 @media (max-width: 900px) { .hero-name { top: 9vh; } }
 
 /* Contact and keyboard usability */
-.side-email { overflow-wrap:anywhere; text-align:left; font-size:12px; }
 .contact-actions { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:28px; }
-.contact-details { text-align:center; margin-top:22px; line-height:2; overflow-wrap:anywhere; color:var(--muted); }
 .price { font-size:clamp(26px,3vw,40px); }
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible { outline:2px solid var(--aqua); outline-offset:5px; }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.split .line{transform:none!important;opacity:1!important}}
@@ -460,7 +455,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible { 
   align-items: center;
 }
 .hero-copy { z-index: 1; }
-.hero-copy .hero-title { font-size: clamp(36px, 5.4vw, 84px); text-wrap: balance; }
+.hero-copy .hero-title { font-size: clamp(32px, 4.3vw, 70px); white-space: nowrap; }
 .hero-copy p { max-width: 36ch; margin: 18px 0 25px; color: var(--muted); }
 .hero-copy .btn { gap: .75em; }
 .hero-gallery {
@@ -494,7 +489,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible { 
   .hero-gallery { grid-row: 1; width: min(100%, 300px, 38svh); }
   .hero-copy { text-align: center; }
   .hero-copy p { margin-inline: auto; }
-  .hero-copy .hero-title { font-size: clamp(32px, 8vw, 50px); }
+  .hero-copy .hero-title { font-size: clamp(26px, 8vw, 50px); }
 }
 .hero-gallery > img:first-child { position: relative; }
 

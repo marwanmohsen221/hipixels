@@ -363,18 +363,6 @@ track.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, s: track.s
 window.addEventListener("pointermove", (e) => { if (drag) track.scrollLeft = drag.s - (e.clientX - drag.x); });
 window.addEventListener("pointerup", () => { if (drag) { drag = null; track.style.scrollSnapType = ""; } });
 
-// Copy email
-$(".side-email").addEventListener("click", async (e) => {
-  let copied = false;
-  try { await navigator.clipboard.writeText(e.currentTarget.dataset.copy); copied = true; } catch {
-    const input = document.createElement('textarea'); input.value = e.currentTarget.dataset.copy; document.body.appendChild(input); input.select(); try { copied = document.execCommand('copy'); } catch {} input.remove();
-  }
-  const t = $("#toast");
-  t.textContent = copied ? "Email copied" : "Copy email: amr.mohamed.ayman@gmail.com";
-  t.classList.add("show");
-  setTimeout(() => t.classList.remove("show"), 1600);
-});
-
 // Rolling digits on journey years (start at 0000, roll to the real year when revealed)
 $$(".j-year").forEach((el) => {
   const digits = el.textContent.trim().split("");
