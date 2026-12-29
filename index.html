@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HiPiXeLs — Web & App Development</title>
+  <meta name="description" content="HiPiXeLs builds responsive websites, web applications and mobile apps. Get in touch to discuss your project." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=20261229" />
+</head>
+
+<body>
+
+  <!-- ============ STICKY SIDEBAR (appears after hero) ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="side-card">
+      <div class="side-top">
+        <a href="#home" class="logo-chip">HiPiXeLs<span>.</span></a>
+        <div class="socials">
+          <a href="mailto:amr.mohamed.ayman@gmail.com" aria-label="Email HiPiXeLs">@</a>
+          <a href="https://wa.me/201022097233" target="_blank" rel="noopener" aria-label="Message HiPiXeLs on WhatsApp">WA</a>
+        </div>
+      </div>
+      <p class="side-text">Websites and applications built around your business and your users.</p>
+    </div>
+    <div class="side-card side-stats">
+      <div><strong>Web</strong><span>Development</span></div>
+      <div><strong>App</strong><span>Development</span></div>
+    </div>
+    <nav class="side-card side-nav">
+      <a href="#home" data-section="home"><i>⌂</i>Home</a>
+      <a href="#about" data-section="about"><i>◐</i>About Us</a>
+      <a href="#work" data-section="work"><i>▣</i>Projects</a>
+      <a href="#get" data-section="get"><i>◆</i>What you get</a>
+      <a href="#clients" data-section="clients"><i>●</i>Process</a>
+      <a href="#faq" data-section="faq"><i>?</i>FAQ</a>
+    </nav>
+    <div class="side-marquee">
+      <div class="marquee-track">
+        <span>WEB DEVELOPMENT</span><span>APP DEVELOPMENT</span><span>RESPONSIVE DESIGN</span><span>API INTEGRATIONS</span>
+        <span>WEB DEVELOPMENT</span><span>APP DEVELOPMENT</span><span>RESPONSIVE DESIGN</span><span>API INTEGRATIONS</span>
+      </div>
+    </div>
+    <button class="side-email" data-copy="amr.mohamed.ayman@gmail.com">amr.mohamed.ayman@gmail.com <span>⧉</span></button>
+    <a href="#contact" class="btn btn-aqua btn-block">Discuss a Project</a>
+  </aside>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <h1 class="hero-name">HiPiXeLs</h1>
+      <nav class="hero-nav">
+        <div><a href="#home">Home</a><a href="#about">About Us</a><a href="#work">Projects</a></div>
+        <div><a href="#get">What you get</a><a href="#clients">Process</a><a
+            href="#faq">FAQ</a></div>
+      </nav>
+
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <h2 class="hero-title">Your business,<br />fully digital.</h2>
+          <p>CRMs, operating systems, websites and landing pages, built around the way you work.</p>
+          <a class="btn btn-aqua" href="#work">Explore our work <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="hero-gallery" aria-label="HiPiXeLs mascot">
+          <img src="images/hero-mascot-1.webp" width="660" height="990" alt="HiPiXeLs robot mascot with glowing headphones" fetchpriority="high" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / JOURNEY ============ -->
+    <section class="about content" id="about">
+      <span class="tag">Start small, grow big</span>
+      <h2 class="h-section">About Us <span class="muted">(&amp;)</span><br />What We Build</h2>
+      <p class="lead">HiPiXeLs builds the digital side of your business, from the system your team works on every day to the page that brings in your next customer.</p>
+
+      <div class="timeline">
+        <svg class="timeline-line" aria-hidden="true">
+          <path class="tl-base" />
+          <path class="tl-progress" />
+          <circle class="tl-dot" r="7" />
+        </svg>
+        <!-- Cards are generated from JOURNEY in script.js -->
+        <div id="journey"></div>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED WORK ============ -->
+    <section class="work content dark" id="work">
+      <div class="work-head">
+        <div>
+          <span class="tag tag-dark">Selected work</span>
+          <h2 class="h-section">Crafted Carefully,<br />Made to Perform</h2>
+        </div>
+        <p>Over the years I've helped businesses across many industries turn ideas into websites that look and work
+          exactly as they imagined. Here's some of that work.</p>
+      </div>
+      <div class="work-grid" id="workGrid"><!-- generated from PROJECTS in script.js --></div>
+    </section>
+
+    <!-- ============ WHAT YOU GET ============ -->
+    <section class="get content" id="get">
+      <span class="tag center">Capabilities overview</span>
+      <p class="statement">
+        Strategy, <span class="pill-ico">✦</span> precision and development
+        combined <span class="pill-ico">◆</span> — turning your vision into a
+        powerful digital <span class="pill-ico">●</span> experience that feels effortless.
+      </p>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta content" id="contact">
+      <h2 class="cta-title">Let's Build<br /><span class="hl">Something</span><br />Great Together</h2>
+      <p class="lead center">Have a website or app in mind? Let’s turn your idea into a clear, useful digital experience.</p>
+      <p class="cta-small">Have something in mind?</p>
+      <div class="contact-actions"><a href="mailto:amr.mohamed.ayman@gmail.com" class="btn btn-aqua btn-big">Email Us</a><a href="https://wa.me/201022097233" target="_blank" rel="noopener" class="btn btn-deep btn-big">WhatsApp</a></div><p class="contact-details"><a href="mailto:amr.mohamed.ayman@gmail.com">amr.mohamed.ayman@gmail.com</a><br /><a href="tel:+201022097233">01022097233</a></p>
+    </section>
+
+    <!-- ============ WORKING PROCESS ============ -->
+    <section class="clients content" id="clients">
+      <div class="clients-head">
+        <div>
+          <span class="tag">How we work</span>
+          <h2 class="h-section">From First Idea<br />To Final Launch</h2>
+        </div>
+        <div class="slider-ctrls">
+          <button class="round" id="prevT" aria-label="Previous">←</button>
+          <button class="round" id="nextT" aria-label="Next">→</button>
+        </div>
+      </div>
+      <div class="testimonials" id="testimonials"><!-- generated from TESTIMONIALS in script.js --></div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq content" id="faq">
+      <span class="tag">FAQ</span>
+      <h2 class="h-section">Questions<br />&amp; Answers</h2>
+      <div class="faq-list" id="faqList"><!-- generated from FAQ in script.js --></div>
+    </section>
+
+    <footer class="site-footer content">
+      <div class="footer-name">HiPiXeLs</div>
+      <div class="footer-row">
+        <span>© <span id="year"></span> HiPiXeLs. All rights reserved.</span>
+        <span><a href="tel:+201022097233">Call</a> · <a href="https://wa.me/201022097233" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:amr.mohamed.ayman@gmail.com">Email</a></span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Journey modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="story-title">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <span class="modal-year"></span>
+      <h3 class="modal-title" id="story-title"></h3>
+      <p class="modal-body"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Email copied</div>
+  <script src="script.js?v=20261229"></script>
+  <script src="effects.js?v=20261229"></script>
+  <a class="whatsapp-float" href="https://wa.me/201022097233" target="_blank" rel="noopener"
+    aria-label="Chat with HiPiXeLs on WhatsApp at +20 102 209 7233">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true" focusable="false">
+      <path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.14-1.34A10 10 0 1 0 12 2Zm0 18.27c-1.58 0-3.13-.44-4.47-1.27l-.32-.19-3.05.8.82-2.98-.2-.33A8.27 8.27 0 1 1 12 20.27Zm4.53-6.19c-.25-.13-1.46-.72-1.68-.8-.23-.08-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.36-1.7-.15-.24-.02-.38.11-.5.11-.11.24-.29.37-.43.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.31-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.65 4.21 3.71.59.25 1.05.4 1.4.51.59.19 1.13.17 1.55.1.48-.07 1.46-.6 1.67-1.17.2-.57.2-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z" />
+    </svg>
+  </a>
+</body>
+
+</html>
